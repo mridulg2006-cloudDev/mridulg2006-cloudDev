@@ -63,7 +63,7 @@ I build products across the complete application path: **interface, API, data, a
 | 05 | **5-HexaCALM** | Production build | `████████░░ 80%` | Multi-tenant college SaaS |
 | 06 | **6-Coding-360** | Foundation | `█▌░░░░░░░░ 15%` | Open learning repository |
 | 07 | **7-AutoRev-1.0** | Production build | `████████░░ 80%` | Reverse-engineering platform |
-| 08 | **8-AutoRev-2.0** | Production build | `████████░░ 80%` | AI static malware analysis |
+| 08 | **8-AutoRev-2.0** | Production build | `█████████░ 90%` | AI static malware analysis |
 | 09 | **9-ApexWall** | Foundation | `█▌░░░░░░░░ 15%` | Modular Formula racing platform |
 | 10 | **10-Pit-Wall-360** | Active prototype | `████▌░░░░░ 45%` | Real-time F1 dashboard |
 | 11 | **11-PitWall-360-NewGen** | Active prototype | `████▌░░░░░ 45%` | Zero-infrastructure F1 dashboard |
