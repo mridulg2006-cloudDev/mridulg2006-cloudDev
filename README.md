@@ -19,7 +19,7 @@
 
 | | |
 |---|---|
-| **Role sought** | Software engineering internship or full-time role · full-stack web first |
+| **Role sought** | Software engineering internship or full-time role · full-stack web first ([role fit ↓](#-roles-my-projects-point-to)) |
 | **Education** | B.Tech Computer Science & Engineering, SRM University Delhi-NCR · graduating **2027** |
 | **Location** | India |
 | **Core stack** | TypeScript · React · Next.js · Node.js / Express · Python / FastAPI · MongoDB |
@@ -37,6 +37,27 @@
 - Systems thinker. I use AI as a multiplier for my own judgement, not as a replacement for it.
 - Since my first year I've run a 400+ member student community where we share what we learn.
 - Formula 1 fan, which is how PitWall 360° started.
+
+## 🛠️ How I build
+
+| Stage | What I do | Where you can see it |
+|---|---|---|
+| **Before** | Write the spec first: problem, users, phases, hard rules and a build checklist | AutoRev's landing and dashboard specs and roadmap; PitWall's phase checklist and hard rules |
+| **During** | Skeleton first, then one module at a time; split by tiers so two layers are never broken at once | PitWall's Basic → Intermediate → Hero tiers; AutoRev's one-folder-per-engine pipeline |
+| **After** | Audit each project against a written rubric (features vs. docs, build, tests, code quality), fix the gaps, re-audit | WeatherLens and PassGen gained test suites and honest READMEs in their re-audits (scores below) |
+
+## 🎯 Roles my projects point to
+
+| Role | Evidence from my projects |
+|---|---|
+| **Full-stack developer** | Three-tier apps: React frontend → Express or FastAPI API → MongoDB, plus a Python ML service (QueueLess, DwellIQ); Next.js + FastAPI + Celery (AutoRev) |
+| **Frontend / UI engineer** | Responsive, animated interfaces tested down to 390 px (WeatherLens, PitWall); Next.js analyst dashboard (AutoRev) |
+| **Backend / API developer** | JWT auth with refresh, role-based access, rate limits, validation; async job queue with progress polling (QueueLess, DwellIQ, AutoRev) |
+| **Security-minded engineer** | Static malware-analysis pipeline with MITRE ATT&CK mapping and YARA output (AutoRev, team); CSPRNG password generation (PassGen); hardened uploads |
+| **ML-integrated product developer** | Models served behind APIs with explainability: SHAP and confidence ranges (DwellIQ), wait-time prediction (QueueLess) |
+| **Edge / DevOps-leaning developer** | Cloudflare Pages + Workers with KV caching, deployed from GitHub Actions; tests gate CI (PitWall, PassGen) |
+
+<sub>What drives me: owning a product from the spec to a deployed, tested build, and being honest about where each one stands.</sub>
 
 ## 🚀 Featured projects
 
