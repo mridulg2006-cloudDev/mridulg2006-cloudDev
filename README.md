@@ -23,7 +23,7 @@
 | **Education** | B.Tech Computer Science & Engineering, SRM University Delhi-NCR · graduating **2027** |
 | **Location** | India |
 | **Core stack** | TypeScript · React · Next.js · Node.js / Express · Python / FastAPI · MongoDB |
-| **Proof** | 6 featured projects below, each scored against my own audit rubric · 4 have automated tests, 2 run them in CI |
+| **Proof** | 4 featured projects below, 2 of them live · all 4 have automated tests, 3 run them in CI |
 | **Contact** | <a href="https://github.com/mridulg2006-cloudDev"><img src="https://img.shields.io/badge/GitHub-mridulg2006--cloudDev-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a> |
 
 <!-- Add LinkedIn / email badges here when you want them public, e.g.
@@ -42,107 +42,68 @@
 
 | Stage | What I do | Where you can see it |
 |---|---|---|
-| **Before** | Write the spec first: problem, users, phases, hard rules and a build checklist | AutoRev's landing and dashboard specs and roadmap; PitWall's phase checklist and hard rules |
-| **During** | Skeleton first, then one module at a time; split by tiers so two layers are never broken at once | PitWall's Basic → Intermediate → Hero tiers; AutoRev's one-folder-per-engine pipeline |
+| **Before** | Write the spec first: problem, users, phases, hard rules and a build checklist | PitWall's phase plans and hard rules; Sauda's versioned feature list (v1.0 → v1.2) |
+| **During** | Skeleton first, then one module at a time, with the core logic kept apart from the transport | PitWall's shared logic used by both the pages and the Worker; Sauda's pure-JS game engine kept separate from its Socket.io server |
 | **After** | Audit each project against a written rubric (features vs. docs, build, tests, code quality), fix the gaps, re-audit | WeatherLens and PassGen gained test suites and honest READMEs in their re-audits (scores below) |
 
 ## 🎯 Roles my projects point to
 
 | Role | Evidence from my projects |
 |---|---|
-| **Full-stack developer** | Three-tier apps: React frontend → Express or FastAPI API → MongoDB, plus a Python ML service (QueueLess, DwellIQ); Next.js + FastAPI + Celery (AutoRev) |
-| **Frontend / UI engineer** | Responsive, animated interfaces tested down to 390 px (WeatherLens, PitWall); Next.js analyst dashboard (AutoRev) |
-| **Backend / API developer** | JWT auth with refresh, role-based access, rate limits, validation; async job queue with progress polling (QueueLess, DwellIQ, AutoRev) |
-| **Security-minded engineer** | Static malware-analysis pipeline with MITRE ATT&CK mapping and YARA output (AutoRev, team); CSPRNG password generation (PassGen); hardened uploads |
-| **ML-integrated product developer** | Models served behind APIs with explainability: SHAP and confidence ranges (DwellIQ), wait-time prediction (QueueLess) |
-| **Edge / DevOps-leaning developer** | Cloudflare Pages + Workers with KV caching, deployed from GitHub Actions; tests gate CI (PitWall, PassGen) |
+| **Full-stack developer** | Vite PWA client → Node.js + Socket.io server → pure-JS game engine, deployed on Render (Sauda); static pages → Cloudflare Worker gateway → two public F1 APIs (PitWall) |
+| **Frontend / UI engineer** | Responsive, animated interfaces tested at 390–400 px (WeatherLens, PitWall, Sauda); weather-driven theming and charts (WeatherLens) |
+| **Backend / real-time developer** | Socket.io rooms with reconnect, seat hold and per-IP room limits (Sauda); Worker with KV and edge caching, crons and a rate-paced API client (PitWall) |
+| **Security-minded engineer** | Dedicated security suite for XSS, abuse, session and HTTP checks, plus `npm audit` in CI (Sauda); CSPRNG password generation (PassGen) |
+| **Edge / DevOps-leaning developer** | Cloudflare Pages + Workers deployed from GitHub Actions, with tests gating the deploy (PitWall); CI across Python 3.9, 3.12 and 3.13 (PassGen) |
 
 <sub>What drives me: owning a product from the spec to a deployed, tested build, and being honest about where each one stands.</sub>
 
 ## 🚀 Featured projects
 
+<!-- Repositories are private, so each card names the repo and links only to what is public (live demos, screenshots). -->
 <!-- Scores come from my self-audit repo (rubric: features vs docs, run/build, tests, code quality, docs accuracy). -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏎️ PitWall 360° (NewGen)
-Real-time Formula 1 dashboard: race countdown, standings, last-race podium, qualifying and season calendar.
+### 🏎️ PitWall 360°
+<sub>`app.a-PitWall-360`</sub>
+
+Unofficial F1 fan site for the 2026 season: standings, weekend results, a Circuit 360 replay of finished sessions and a personal "2026 Rewind" for your driver.
 
 <img src="https://img.shields.io/badge/HTML%2FCSS%2FJS-vanilla-0EA5E9?style=flat-square&logo=javascript&logoColor=white" alt="Vanilla HTML, CSS and JavaScript" />
 <img src="https://img.shields.io/badge/Cloudflare-Pages%20%2B%20Workers-0EA5E9?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Pages and Workers" />
-<img src="https://img.shields.io/badge/node%3Atest-228%20tests-6366F1?style=flat-square&logo=nodedotjs&logoColor=white" alt="node:test, 228 tests" />
+<img src="https://img.shields.io/badge/node%3Atest-tests%20in%20CI-6366F1?style=flat-square&logo=nodedotjs&logoColor=white" alt="node:test suites run in CI" />
 
-- 8 panels fed by the Jolpica F1 API with a cache → API → stale → skeleton fallback, so a panel never renders blank
-- Cloudflare Worker gateway with KV caching and an auto-updating news feed
-- 228 tests run under 3 timezones; GitHub Actions deploys Pages and the Worker
+- Five single-file pages and one Cloudflare Worker, fed by Jolpica F1 and OpenF1, running at ₹0/month
+- Dashboard panels fall back from cache to API to stale data to a skeleton, so a panel never renders blank
+- Worker gateway with KV and edge caching, crons and a paced OpenF1 client; tests must pass before GitHub Actions deploys
 
 <img src="./assets/scores/pitwall.svg" width="280" alt="Self-audited completion: 81.0/100" /><br/>
 🟡 **Polishing**
 
-[Repo](https://github.com/mridulg2006-cloudDev/PitWall-360--NewGen) · [Live demo](https://pitwall360.pages.dev)
+[Live site](https://pitwall360.pages.dev)
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ AutoRev MCP 2.0
-AI-assisted static malware analysis: upload a binary, get behaviours, MITRE ATT&CK mapping, a CVSS-style score and a verdict. It never executes the file.
+### 🃏 Sauda
+<sub>`app.f-Sauda-Arcade`</sub>
 
-<img src="https://img.shields.io/badge/Next.js-15-0EA5E9?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
-<img src="https://img.shields.io/badge/FastAPI-Celery%20%2B%20Redis-0EA5E9?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI with Celery and Redis" />
-<img src="https://img.shields.io/badge/Radare2%20%C2%B7%20Ghidra%20%C2%B7%20CAPA-engines-6366F1?style=flat-square" alt="Radare2, Ghidra and CAPA engines" />
+Property card game to play with family on your phone: no login, no database, no payments. Play against bots, pass-and-play, or join an online room by code.
 
-- Async upload → analysis pipeline (FastAPI + Celery + Redis) producing JSON and PDF reports
-- MITRE ATT&CK heatmap, IOC extraction, YARA rule generation, analysis history and a plugin loader
-- MCP server exposes the analyser as tools for AI agents; uploads are MIME-checked, size-capped and rate-limited
+<img src="https://img.shields.io/badge/Vite-vanilla%20JS%20PWA-0EA5E9?style=flat-square&logo=vite&logoColor=white" alt="Vite with vanilla JavaScript, as a PWA" />
+<img src="https://img.shields.io/badge/Node.js-Socket.io-0EA5E9?style=flat-square&logo=socketdotio&logoColor=white" alt="Node.js with Socket.io" />
+<img src="https://img.shields.io/badge/Vitest%20%2B%20Playwright-CI-6366F1?style=flat-square&logo=vitest&logoColor=white" alt="Vitest and Playwright in CI" />
 
-👥 Team project with **Himanshu Shekhar** and **Ishan Jyoti** · SRM University Delhi-NCR
+- Pure-JavaScript game engine; online rooms with invite links, QR join, host approval and bots in empty seats
+- Reconnect within a seat-hold window, then a bot takes over; rematch, house rules, sounds and an installable PWA
+- CI runs unit tests, 400 px Playwright UI tests, a raw-socket security suite and `npm audit`
 
-<img src="./assets/scores/autorev.svg" width="280" alt="Self-audited completion: 71.3/100" /><br/>
-🟡 **Polishing**
+🟢 **Live** · <sub>not yet self-audited</sub>
 
-[Repo](https://github.com/mridulg2006-cloudDev/4-AutoRev-2.0)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🕐 QueueLess
-Virtual queue platform for Indian banks, hospitals and government offices: volunteers log counter data, and an ML model predicts wait times.
-
-<img src="https://img.shields.io/badge/React-Vite-0EA5E9?style=flat-square&logo=react&logoColor=white" alt="React with Vite" />
-<img src="https://img.shields.io/badge/Express-MongoDB-0EA5E9?style=flat-square&logo=express&logoColor=white" alt="Express and MongoDB" />
-<img src="https://img.shields.io/badge/FastAPI-scikit--learn-6366F1?style=flat-square&logo=scikitlearn&logoColor=white" alt="FastAPI with scikit-learn" />
-
-- Random-forest wait-time prediction with Green / Yellow / Orange / Red crowd bands
-- Counter allocation that assigns each visitor to the counter with the shortest estimated wait
-- User / volunteer / admin roles, email-OTP signup, JWT refresh, login lockout and rate limits
-
-<img src="./assets/scores/queueless.svg" width="280" alt="Self-audited completion: 75.1/100" /><br/>
-🟡 **Polishing**
-
-[Repo](https://github.com/mridulg2006-cloudDev/5-QueueLess)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏠 DwellIQ Homes
-AI real-estate platform for India: a property price estimator that also explains its prediction.
-
-<img src="https://img.shields.io/badge/React-TypeScript-0EA5E9?style=flat-square&logo=typescript&logoColor=white" alt="React with TypeScript" />
-<img src="https://img.shields.io/badge/Express-MongoDB-0EA5E9?style=flat-square&logo=express&logoColor=white" alt="Express and MongoDB" />
-<img src="https://img.shields.io/badge/FastAPI-LightGBM%20%2B%20SHAP-6366F1?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI with LightGBM and SHAP" />
-
-- 5-step price-estimator wizard → Express API → LightGBM model
-- Top-3 SHAP feature explanations and a confidence score from quantile models
-- JWT auth, Zod validation, Helmet and rate limiting on the API
-
-<img src="./assets/scores/dwelliq.svg" width="280" alt="Self-audited completion: 67.5/100" /><br/>
-🔵 **In progress**
-
-[Repo](https://github.com/mridulg2006-cloudDev/2-DweLLIQ)
+[Live game](https://sauda-qrh6.onrender.com) <sub>(free tier: the first load can take about a minute while the server wakes up)</sub>
 
 </td>
 </tr>
@@ -150,6 +111,8 @@ AI real-estate platform for India: a property price estimator that also explains
 <td width="50%" valign="top">
 
 ### ⛅ WeatherLens
+<sub>`learn.a-WeatherLens`</sub>
+
 Single-page weather app with current, 24-hour and 7-day forecasts and a theme that follows the weather.
 
 <img src="https://img.shields.io/badge/React-Vite-0EA5E9?style=flat-square&logo=react&logoColor=white" alt="React with Vite" />
@@ -163,12 +126,14 @@ Single-page weather app with current, 24-hour and 7-day forecasts and a theme th
 <img src="./assets/scores/weatherlens.svg" width="280" alt="Self-audited completion: 98.0/100" /><br/>
 🟢 **Demo-ready**
 
-[Repo](https://github.com/mridulg2006-cloudDev/1-WeatherLens) · [Screenshot](./assets/projects/weatherlens.jpg)
+[Screenshot](./assets/projects/weatherlens.jpg)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔐 PassGen
+<sub>`learn.b-PassGen`</sub>
+
 Terminal CLI that builds personalised passwords from your chosen length, character sets, word, digits, symbols and initials.
 
 <img src="https://img.shields.io/badge/Python-CLI-0EA5E9?style=flat-square&logo=python&logoColor=white" alt="Python CLI" />
@@ -182,17 +147,15 @@ Terminal CLI that builds personalised passwords from your chosen length, charact
 <img src="./assets/scores/passgen.svg" width="280" alt="Self-audited completion: 96.1/100" /><br/>
 🟢 **Demo-ready**
 
-[Repo](https://github.com/mridulg2006-cloudDev/3-PassGen)
-
 </td>
 </tr>
 </table>
 
-<sub>**Self-audited completion** is scored out of 100 against my own rubric: features vs. docs, run/build, tests, code quality and docs accuracy. 🟢 Demo-ready ≥ 85 · 🟡 Polishing 70–84 · 🔵 In progress &lt; 70. These are my own audits, not external ratings.</sub>
+<sub>**Self-audited completion** is scored out of 100 against my own rubric: features vs. docs, run/build, tests, code quality and docs accuracy. 🟢 Demo-ready ≥ 85 · 🟡 Polishing 70–84 · 🔵 In progress &lt; 70. These are my own audits, not external ratings. Repositories are private; live links are public.</sub>
 
 ## 🧰 Tech stack
 
-<sub>Only tools used in the projects above.</sub>
+<sub>Tools used across my app, inwork, learn and tool repositories.</sub>
 
 | | |
 |---|---|
@@ -201,6 +164,21 @@ Terminal CLI that builds personalised passwords from your chosen length, charact
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" height="40" alt="Node.js, Express, FastAPI" /> |
 | **Data & DevOps** | <img src="https://skillicons.dev/icons?i=mongodb,redis,sqlite,sklearn,docker,cloudflare,githubactions" height="40" alt="MongoDB, Redis, SQLite, scikit-learn, Docker, Cloudflare, GitHub Actions" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vitest,pnpm" height="40" alt="Git, GitHub, Vitest, pnpm" /> |
+
+## 📈 Most used languages
+
+<!--
+  Static snapshot (21 Dec 2026) of GitHub's language byte counts, summed over the 18 repositories
+  with code in the app, inwork, learn and tool categories. Archived (uarchive) repos are not counted.
+  It is a committed SVG, so it needs no token and makes no network calls; regenerate it to refresh.
+-->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+    <img src="./assets/languages-light.svg" width="480" alt="Most used languages: TypeScript 60.8%, JavaScript 23.3%, HTML 7.0%, Python 5.2%, CSS 2.9%, PL/pgSQL 0.5%, other 0.3%" />
+  </picture>
+</p>
 
 ## 📊 GitHub stats
 
@@ -215,10 +193,6 @@ Terminal CLI that builds personalised passwords from your chosen length, charact
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mridulg2006-cloudDev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=0EA5E9&icon_color=6366F1&text_color=C9D1D9" />
     <img src="https://github-readme-stats.vercel.app/api?username=mridulg2006-cloudDev&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0284C7&icon_color=6366F1&text_color=24292F" height="165" alt="GitHub stats for mridulg2006-cloudDev" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mridulg2006-cloudDev&layout=compact&hide_border=true&bg_color=0D1117&title_color=0EA5E9&text_color=C9D1D9" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mridulg2006-cloudDev&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0284C7&text_color=24292F" height="165" alt="Most used languages" />
   </picture>
 </p>
 
@@ -246,7 +220,6 @@ Terminal CLI that builds personalised passwords from your chosen length, charact
 ## 🔭 Currently
 
 - Bringing every project up to the same bar: honest READMEs, one-command setup and automated tests in CI.
-- Next up: refreshing PitWall's README to match the deployed state, adding a test suite and env template to QueueLess, and landing AutoRev's CI and build fixes.
 - Learning focus: deeper testing practice on full-stack apps, then mobile development.
 
 ## 🤝 Connect
