@@ -1,169 +1,219 @@
-<div align="center">
-  <img src="./assets/nexus-hero.svg" width="100%" alt="Mridul — Full-Stack Developer" />
-</div>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=190&section=header&text=Mridul%20Gupta&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20ships%20end-to-end%2C%20tested%20projects&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Mridul Gupta — full-stack developer who ships end-to-end, tested projects" />
+</p>
 
-<div align="center">
-  <strong>Building polished interfaces, reliable backends, AI-assisted systems and security-focused developer tools.</strong>
-  <br/><br/>
-  <code>DESIGN → BUILD → VERIFY → SHIP → IMPROVE</code>
-</div>
+<p align="center">
+  <a href="https://github.com/mridulg2006-cloudDev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=520&lines=Full-stack+web+developer;Building+F1+data+dashboards;Shipping+end-to-end%2C+tested+projects;Using+AI+as+a+multiplier%2C+not+a+replacement" alt="Typing animation: Full-stack web developer · Building F1 data dashboards · Shipping end-to-end, tested projects · Using AI as a multiplier, not a replacement" />
+  </a>
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Full--time-0EA5E9?style=flat-square" alt="Open to internships and full-time roles" />
+  <img src="https://img.shields.io/badge/B.Tech%20CSE-Class%20of%202027-6366F1?style=flat-square" alt="B.Tech CSE, class of 2027" />
+  <img src="https://img.shields.io/badge/Based%20in-India-0EA5E9?style=flat-square" alt="Based in India" />
+</p>
 
-<div align="center">
-  <img src="./assets/pulse-divider.svg" width="100%" alt="Animated divider" />
-</div>
+## ⚡ Recruiter snapshot
 
-## `01 // Developer Console`
-
-```yaml
-identity: Mridul Gupta 
-role: Frontend + Backend Developer
-engineering_focus:
-  - Full-stack product development
-  - AI-assisted applications
-  - Backend APIs and automation
-  - Security and reverse-engineering platforms
-  - Real-time Formula racing experiences
-current_mode: Building independently, validating carefully, shipping progressively
-```
-
-I build products across the complete application path: **interface, API, data, automation, deployment and iteration**. My repositories are organized as an evolving engineering portfolio rather than a collection of disconnected tutorials.
-
-<div align="center">
-  <img src="./assets/stack-orbit.svg" width="100%" alt="Animated full-stack technology orbit" />
-</div>
-
-## `02 // Core Stack`
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css,python,fastapi,postgres,docker,git,github,cloudflare,vscode&perline=7" alt="Technology stack" />
-</div>
-
-<br/>
-
-| Layer | Working toolkit |
+| | |
 |---|---|
-| **Frontend** | TypeScript, JavaScript, React, Next.js, HTML, CSS |
-| **Backend** | Python, FastAPI, API design, automation workflows |
-| **Data** | PostgreSQL, structured application data, real-world data ingestion |
-| **Platform** | Docker, GitHub Actions, Cloudflare Pages, Git-based delivery |
-| **Specialization** | AI products, reverse engineering, static malware analysis, real-time dashboards |
+| **Role sought** | Software engineering internship or full-time role · full-stack web first ([role fit ↓](#-roles-my-projects-point-to)) |
+| **Education** | B.Tech Computer Science & Engineering, SRM University Delhi-NCR · graduating **2027** |
+| **Location** | India |
+| **Core stack** | TypeScript · React · Next.js · Node.js / Express · Python / FastAPI · MongoDB |
+| **Proof** | 4 featured projects below, 2 of them live · all 4 have automated tests, 3 run them in CI |
+| **Contact** | <a href="https://github.com/mridulg2006-cloudDev"><img src="https://img.shields.io/badge/GitHub-mridulg2006--cloudDev-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a> |
 
-## `03 // Project Control Deck`
+<!-- Add LinkedIn / email badges here when you want them public, e.g.
+<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0EA5E9?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+-->
 
-> Repository format: **`Project No.-Project Name-Version`**. A version suffix is used only when it is part of the project identity, as with AutoRev.
+## 👋 About me
 
-| No. | Repository / Project | State | Progress | Domain |
-|---:|---|---|---:|---|
-| 01 | **1-WeatherLens** | Shipped | `██████████ 100%` | Weather web application |
-| 02 | **2-DweLLIQ** | Shipped | `██████████ 100%` | AI real estate + interior SaaS |
-| 03 | **3-QueueLess** | Production build | `████████░░ 80%` | AI virtual queue platform |
-| 04 | **4-PassGen** | Shipped | `██████████ 100%` | Python terminal CLI |
-| 05 | **5-HexaCALM** | Production build | `████████░░ 80%` | Multi-tenant college SaaS |
-| 06 | **6-Coding-360** | Foundation | `█▌░░░░░░░░ 15%` | Open learning repository |
-| 07 | **7-AutoRev-1.0** | Production build | `████████░░ 80%` | Reverse-engineering platform |
-| 08 | **8-AutoRev-2.0** | Production build | `█████████░ 90%` | AI static malware analysis |
-| 09 | **9-ApexWall** | Foundation | `█▌░░░░░░░░ 15%` | Modular Formula racing platform |
-| 10 | **10-Pit-Wall-360** | Active prototype | `████▌░░░░░ 45%` | Real-time F1 dashboard |
-| 11 | **11-PitWall-360-NewGen** | Active prototype | `████▌░░░░░ 45%` | Zero-infrastructure F1 dashboard |
-| 12 | **12-The-Pit-Wall-360** | Active prototype | `████▌░░░░░ 45%` | Immersive Next.js + OpenF1 experience |
+- Final-year CSE student who builds and ships projects end-to-end: UI/UX, frontend, backend and data.
+- Web development first; mobile, game dev, AI/ML and, long term, systems programming next.
+- Systems thinker. I use AI as a multiplier for my own judgement, not as a replacement for it.
+- Since my first year I've run a 400+ member student community where we share what we learn.
+- Formula 1 fan, which is how PitWall 360° started.
 
-<details open>
-<summary><strong>SHIPPED SYSTEMS // 100%</strong></summary>
-<br/>
+## 🛠️ How I build
 
-### `1-WeatherLens`
-A responsive weather website focused on fast, clear access to current weather information.
+| Stage | What I do | Where you can see it |
+|---|---|---|
+| **Before** | Write the spec first: problem, users, phases, hard rules and a build checklist | PitWall's phase plans and hard rules; Sauda's versioned feature list (v1.0 → v1.2) |
+| **During** | Skeleton first, then one module at a time, with the core logic kept apart from the transport | PitWall's shared logic used by both the pages and the Worker; Sauda's pure-JS game engine kept separate from its Socket.io server |
+| **After** | Audit each project against a written rubric (features vs. docs, build, tests, code quality), fix the gaps, re-audit | WeatherLens and PassGen gained test suites and honest READMEs in their re-audits (scores below) |
 
-### `2-DweLLIQ`
-An **AI-powered real-estate and interior platform for India**, designed and built with the product depth, structure and polish expected from a funded SaaS company.
+## 🎯 Roles my projects point to
 
-### `4-PassGen`
-A terminal-only Python CLI that creates personalized passwords from a chosen length, character categories, an optional specific word, digits, symbols and initials.
+| Role | Evidence from my projects |
+|---|---|
+| **Full-stack developer** | Vite PWA client → Node.js + Socket.io server → pure-JS game engine, deployed on Render (Sauda); static pages → Cloudflare Worker gateway → two public F1 APIs (PitWall) |
+| **Frontend / UI engineer** | Responsive, animated interfaces tested at 390–400 px (WeatherLens, PitWall, Sauda); weather-driven theming and charts (WeatherLens) |
+| **Backend / real-time developer** | Socket.io rooms with reconnect, seat hold and per-IP room limits (Sauda); Worker with KV and edge caching, crons and a rate-paced API client (PitWall) |
+| **Security-minded engineer** | Dedicated security suite for XSS, abuse, session and HTTP checks, plus `npm audit` in CI (Sauda); CSPRNG password generation (PassGen) |
+| **Edge / DevOps-leaning developer** | Cloudflare Pages + Workers deployed from GitHub Actions, with tests gating the deploy (PitWall); CI across Python 3.9, 3.12 and 3.13 (PassGen) |
 
-</details>
+<sub>What drives me: owning a product from the spec to a deployed, tested build, and being honest about where each one stands.</sub>
 
-<details>
-<summary><strong>PRODUCTION BUILDS // 80%</strong></summary>
-<br/>
+## 🚀 Featured projects
 
-### `3-QueueLess`
-An AI-powered virtual queue-management system for India that helps citizens avoid long physical queues at banks, hospitals and government offices. It predicts better visit times using real counter data submitted by on-ground volunteers.
+<!-- Repositories are private, so each card names the repo and links only to what is public (live demos, screenshots). -->
+<!-- Scores come from my self-audit repo (rubric: features vs docs, run/build, tests, code quality, docs accuracy). -->
 
-### `5-HexaCALM`
-**Leave processing, finally fixed.**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Hexa-CALM is a cloud-native, multi-tenant SaaS that replaces the broken Medical/OD-to-attendance pipeline found in legacy college ERPs. Every onboarded college receives its own subdomain: `[slug].hexa-calm.com`.
+### 🏎️ PitWall 360°
+<sub>`app.a-PitWall-360`</sub>
 
-Its core innovation is the **College-Hexa Agent**, a three-mode automation engine—`FULL ON`, `SUGGEST` and `OFF`—designed to reduce a typical one-to-three-week Medical/OD reflection delay to under 24 hours, without putting an LLM in the routine processing path.
+Unofficial F1 fan site for the 2026 season: standings, weekend results, a Circuit 360 replay of finished sessions and a personal "2026 Rewind" for your driver.
 
-### `7-AutoRev-1.0`
-An AI-assisted reverse-engineering platform connecting **Ghidra analysis**, a **FastAPI backend** and a **React frontend**.
+<img src="https://img.shields.io/badge/HTML%2FCSS%2FJS-vanilla-0EA5E9?style=flat-square&logo=javascript&logoColor=white" alt="Vanilla HTML, CSS and JavaScript" />
+<img src="https://img.shields.io/badge/Cloudflare-Pages%20%2B%20Workers-0EA5E9?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Pages and Workers" />
+<img src="https://img.shields.io/badge/node%3Atest-tests%20in%20CI-6366F1?style=flat-square&logo=nodedotjs&logoColor=white" alt="node:test suites run in CI" />
 
-### `8-AutoRev-2.0`
-AI-assisted static malware analysis powered by the **A.R.I.S.E. Engine**:
+- Five single-file pages and one Cloudflare Worker, fed by Jolpica F1 and OpenF1, running at ₹0/month
+- Dashboard panels fall back from cache to API to stale data to a skeleton, so a panel never renders blank
+- Worker gateway with KV and edge caching, crons and a paced OpenF1 client; tests must pass before GitHub Actions deploys
 
-> Automated Reverse Intelligence & Security Engine — a solo rebuild with a production-grade target.
+<img src="./assets/scores/pitwall.svg" width="280" alt="Self-audited completion: 81.0/100" /><br/>
+🟡 **Polishing**
 
-</details>
+[Live site](https://pitwall360.pages.dev)
 
-<details>
-<summary><strong>RACING LAB // 45%</strong></summary>
-<br/>
+</td>
+<td width="50%" valign="top">
 
-### `10-Pit-Wall-360`
-The original fan-first real-time F1 dashboard concept: every lap, every battle and every story, built to make live Formula racing data more accessible.
+### 🃏 Sauda
+<sub>`app.f-Sauda-Arcade`</sub>
 
-### `11-PitWall-360-NewGen`
-A real-time F1 dashboard featuring a race countdown, driver and constructor standings, the last-race podium, qualifying results and the season calendar.
+Property card game to play with family on your phone: no login, no database, no payments. Play against bots, pass-and-play, or join an online room by code.
 
-`Single HTML file · Jolpica API · Cloudflare Pages · zero infrastructure cost`
+<img src="https://img.shields.io/badge/Vite-vanilla%20JS%20PWA-0EA5E9?style=flat-square&logo=vite&logoColor=white" alt="Vite with vanilla JavaScript, as a PWA" />
+<img src="https://img.shields.io/badge/Node.js-Socket.io-0EA5E9?style=flat-square&logo=socketdotio&logoColor=white" alt="Node.js with Socket.io" />
+<img src="https://img.shields.io/badge/Vitest%20%2B%20Playwright-CI-6366F1?style=flat-square&logo=vitest&logoColor=white" alt="Vitest and Playwright in CI" />
 
-### `12-The-Pit-Wall-360`
-A free, immersive real-time F1 dashboard for fans who cannot justify the paywall, combining live data, race-day animation and audio.
+- Pure-JavaScript game engine; online rooms with invite links, QR join, host approval and bots in empty seats
+- Reconnect within a seat-hold window, then a bot takes over; rematch, house rules, sounds and an installable PWA
+- CI runs unit tests, 400 px Playwright UI tests, a raw-socket security suite and `npm audit`
 
-`Next.js · OpenF1`
+🟢 **Live** · <sub>not yet self-audited</sub>
 
-</details>
+[Live game](https://sauda-qrh6.onrender.com) <sub>(free tier: the first load can take about a minute while the server wakes up)</sub>
 
-<details>
-<summary><strong>FOUNDATION SYSTEMS // 15%</strong></summary>
-<br/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### `6-Coding-360`
-A public, open-learning repository documenting a structured journey through programming fundamentals and beyond. Built openly so developers, students and curious learners can study alongside it, reference it or reuse the best notes.
+### ⛅ WeatherLens
+<sub>`learn.a-WeatherLens`</sub>
 
-**No fluff. Clean code. Real concepts.**
+Single-page weather app with current, 24-hour and 7-day forecasts and a theme that follows the weather.
 
-### `9-ApexWall`
-A next-generation modular Formula racing platform planned across static race intelligence, live-session enrichment, circuit tracking, race-pulse analysis and historical replay.
+<img src="https://img.shields.io/badge/React-Vite-0EA5E9?style=flat-square&logo=react&logoColor=white" alt="React with Vite" />
+<img src="https://img.shields.io/badge/Tailwind-Recharts-0EA5E9?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS and Recharts" />
+<img src="https://img.shields.io/badge/Vitest-41%20tests-6366F1?style=flat-square&logo=vitest&logoColor=white" alt="Vitest, 41 tests" />
 
-</details>
+- City autocomplete with keyboard navigation, GPS location and °C / °F toggle
+- Weather-driven theme with rain and snow particles, plus trend charts
+- Responsive down to 390 px; clear error states with Retry
 
-## `04 // Engineering Principles`
+<img src="./assets/scores/weatherlens.svg" width="280" alt="Self-audited completion: 98.0/100" /><br/>
+🟢 **Demo-ready**
 
-```text
-01. Interfaces must feel intentional.
-02. Backends must remain understandable.
-03. AI should accelerate judgment, not replace it.
-04. Security belongs in the design—not at the end.
-05. Every project needs a clear product reason to exist.
-06. Progress is measured by working systems, not repository count.
-```
+[Screenshot](./assets/projects/weatherlens.jpg)
 
-## `05 // Current Mission`
+</td>
+<td width="50%" valign="top">
 
-```text
-[▓▓▓▓▓▓▓▓▓▓] Build projects with real product depth
-[▓▓▓▓▓▓▓▓░░] Strengthen full-stack engineering
-[▓▓▓▓▓▓░░░░] Improve independent problem solving
-[▓▓▓▓░░░░░░] Expand public technical documentation
-```
+### 🔐 PassGen
+<sub>`learn.b-PassGen`</sub>
 
-<div align="center">
-  <img src="./assets/pulse-divider.svg" width="100%" alt="Animated divider" />
-  <strong>BUILD THE INTERFACE. ENGINEER THE SYSTEM. OWN THE RESULT.</strong>
-  <br/><br/>
-  <sub>Private product work • Public engineering identity • Continuous improvement</sub>
-</div>
+Terminal CLI that builds personalised passwords from your chosen length, character sets, word, digits, symbols and initials.
+
+<img src="https://img.shields.io/badge/Python-CLI-0EA5E9?style=flat-square&logo=python&logoColor=white" alt="Python CLI" />
+<img src="https://img.shields.io/badge/pytest-296%20cases-6366F1?style=flat-square&logo=pytest&logoColor=white" alt="pytest, 296 test cases" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-CI-0EA5E9?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions CI" />
+
+- Uses the `secrets` CSPRNG and a Fisher-Yates shuffle; no `random` module
+- Interactive mode plus a scriptable flag mode with clear argparse errors
+- 1–10 strength meter with targeted tips; CI runs on Python 3.9, 3.12 and 3.13
+
+<img src="./assets/scores/passgen.svg" width="280" alt="Self-audited completion: 96.1/100" /><br/>
+🟢 **Demo-ready**
+
+</td>
+</tr>
+</table>
+
+<sub>**Self-audited completion** is scored out of 100 against my own rubric: features vs. docs, run/build, tests, code quality and docs accuracy. 🟢 Demo-ready ≥ 85 · 🟡 Polishing 70–84 · 🔵 In progress &lt; 70. These are my own audits, not external ratings. Repositories are private; live links are public.</sub>
+
+## 🧰 Tech stack
+
+<sub>Tools used across my app, inwork, learn and tool repositories.</sub>
+
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,py,html,css" height="40" alt="TypeScript, JavaScript, Python, HTML, CSS" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" height="40" alt="React, Next.js, Vite, Tailwind CSS" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" height="40" alt="Node.js, Express, FastAPI" /> |
+| **Data & DevOps** | <img src="https://skillicons.dev/icons?i=mongodb,redis,sqlite,sklearn,docker,cloudflare,githubactions" height="40" alt="MongoDB, Redis, SQLite, scikit-learn, Docker, Cloudflare, GitHub Actions" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vitest,pnpm" height="40" alt="Git, GitHub, Vitest, pnpm" /> |
+
+## 📈 Most used languages
+
+<!--
+  Static snapshot (21 Dec 2026) of GitHub's language byte counts, summed over the 18 repositories
+  with code in the app, inwork, learn and tool categories. Archived (uarchive) repos are not counted.
+  It is a committed SVG, so it needs no token and makes no network calls; regenerate it to refresh.
+-->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+    <img src="./assets/languages-light.svg" width="480" alt="Most used languages: TypeScript 60.8%, JavaScript 23.3%, HTML 7.0%, Python 5.2%, CSS 2.9%, PL/pgSQL 0.5%, other 0.3%" />
+  </picture>
+</p>
+
+## 📊 Contributions
+
+<!--
+  The streak card uses the free public streak-stats instance; it reads GitHub's contribution calendar,
+  which includes private-repo contributions. The stats and activity-graph cards were removed: the stats
+  card only counts public repos (it showed zeros) and the activity-graph service was returning errors.
+  The snake is generated by this repo's own workflow.
+-->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mridulg2006-cloudDev&hide_border=true&background=0D1117&ring=0EA5E9&fire=6366F1&currStreakLabel=0EA5E9&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D" />
+    <img src="https://streak-stats.demolab.com?user=mridulg2006-cloudDev&hide_border=true&background=FFFFFF&ring=0284C7&fire=6366F1&currStreakLabel=0284C7&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&stroke=D0D7DE" width="480" alt="GitHub contribution streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mridulg2006-cloudDev/mridulg2006-cloudDev/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/mridulg2006-cloudDev/mridulg2006-cloudDev/output/github-contribution-grid-snake.svg" width="100%" alt="Snake animation eating the contribution grid" />
+  </picture>
+</p>
+
+## 🔭 Currently
+
+- Bringing every project up to the same bar: honest READMEs, one-command setup and automated tests in CI.
+- Learning focus: deeper testing practice on full-stack apps, then mobile development.
+
+## 🤝 Connect
+
+<p align="center">
+  <a href="https://github.com/mridulg2006-cloudDev"><img src="https://img.shields.io/badge/GitHub-mridulg2006--cloudDev-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=110&section=footer&animation=twinkling" width="100%" alt="Footer wave" />
+</p>
