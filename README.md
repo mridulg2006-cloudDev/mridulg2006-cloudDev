@@ -80,8 +80,8 @@ Unofficial F1 fan site for the 2026 season: standings, weekend results, a Circui
 - Dashboard panels fall back from cache to API to stale data to a skeleton, so a panel never renders blank
 - Worker gateway with KV and edge caching, crons and a paced OpenF1 client; tests must pass before GitHub Actions deploys
 
-<img src="./assets/scores/pitwall.svg" width="280" alt="Self-audited completion: 81.0/100" /><br/>
-🟡 **Polishing**
+<img src="./assets/scores/pitwall.svg" width="280" alt="Self-audited completion: 94.5/100" /><br/>
+🟢 **Demo-ready**
 
 [Live site](https://pitwall360.pages.dev)
 
@@ -101,7 +101,8 @@ Property card game to play with family on your phone: no login, no database, no 
 - Reconnect within a seat-hold window, then a bot takes over; rematch, house rules, sounds and an installable PWA
 - CI runs unit tests, 400 px Playwright UI tests, a raw-socket security suite and `npm audit`
 
-🟢 **Live** · <sub>not yet self-audited</sub>
+<img src="./assets/scores/sauda.svg" width="280" alt="Self-audited completion: 92.1/100" /><br/>
+🟢 **Live** · **Demo-ready**
 
 [Live game](https://sauda-qrh6.onrender.com) <sub>(free tier: the first load can take about a minute while the server wakes up)</sub>
 
@@ -123,7 +124,7 @@ Single-page weather app with current, 24-hour and 7-day forecasts and a theme th
 - Weather-driven theme with rain and snow particles, plus trend charts
 - Responsive down to 390 px; clear error states with Retry
 
-<img src="./assets/scores/weatherlens.svg" width="280" alt="Self-audited completion: 98.0/100" /><br/>
+<img src="./assets/scores/weatherlens.svg" width="280" alt="Self-audited completion: 96.9/100" /><br/>
 🟢 **Demo-ready**
 
 [Screenshot](./assets/projects/weatherlens.jpg)
@@ -144,14 +145,14 @@ Terminal CLI that builds personalised passwords from your chosen length, charact
 - Interactive mode plus a scriptable flag mode with clear argparse errors
 - 1–10 strength meter with targeted tips; CI runs on Python 3.9, 3.12 and 3.13
 
-<img src="./assets/scores/passgen.svg" width="280" alt="Self-audited completion: 96.1/100" /><br/>
+<img src="./assets/scores/passgen.svg" width="280" alt="Self-audited completion: 98.8/100" /><br/>
 🟢 **Demo-ready**
 
 </td>
 </tr>
 </table>
 
-<sub>**Self-audited completion** is scored out of 100 against my own rubric: features vs. docs, run/build, tests, code quality and docs accuracy. 🟢 Demo-ready ≥ 85 · 🟡 Polishing 70–84 · 🔵 In progress &lt; 70. These are my own audits, not external ratings. Repositories are private; live links are public.</sub>
+<sub>**Self-audited completion** is scored out of 100 against my own rubric: features vs. docs, run/build, tests, code quality and docs accuracy. 🟢 Demo-ready ≥ 85 · 🟡 Polishing 70–84 · 🔵 In progress &lt; 70. These are my own audits, not external ratings. Scores from audits on 19-22 Nov 2026. Repositories are private; live links are public.</sub>
 
 ## 🧰 Tech stack
 
