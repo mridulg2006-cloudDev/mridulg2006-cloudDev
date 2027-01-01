@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=190&section=header&text=Mridul%20Gupta&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20ships%20end-to-end%2C%20tested%20projects&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Mridul Gupta — full-stack developer who ships end-to-end, tested projects" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=190&section=header&text=Mridul%20Gupta&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Full-Stack%20Developer%20%28Backend-focused%29%20%C2%B7%20ships%20end-to-end%2C%20tested%20projects&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Mridul Gupta — Full-Stack Developer (Backend-focused) · ships end-to-end, tested projects" />
 </p>
 
 <p align="center">
   <a href="https://github.com/mridulg2006-cloudDev">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=520&lines=Full-stack+web+developer;Building+F1+data+dashboards;Shipping+end-to-end%2C+tested+projects;Using+AI+as+a+multiplier%2C+not+a+replacement" alt="Typing animation: Full-stack web developer · Building F1 data dashboards · Shipping end-to-end, tested projects · Using AI as a multiplier, not a replacement" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=520&lines=Full-Stack+Developer+%28Backend-focused%29;Building+F1+data+dashboards;Shipping+end-to-end%2C+tested+projects;Using+AI+as+a+multiplier%2C+not+a+replacement" alt="Typing animation: Full-Stack Developer (Backend-focused) · Building F1 data dashboards · Shipping end-to-end, tested projects · Using AI as a multiplier, not a replacement" />
   </a>
 </p>
 
@@ -24,11 +24,7 @@
 | **Location** | India |
 | **Core stack** | TypeScript · React · Next.js · Node.js / Express · Python / FastAPI · MongoDB |
 | **Proof** | 4 featured projects below, 2 of them live · all 4 have automated tests, 3 run them in CI |
-| **Contact** | <a href="https://github.com/mridulg2006-cloudDev"><img src="https://img.shields.io/badge/GitHub-mridulg2006--cloudDev-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a> |
-
-<!-- Add LinkedIn / email badges here when you want them public, e.g.
-<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0EA5E9?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
--->
+| **Contact** | <a href="https://github.com/mridulg2006-cloudDev"><img src="https://img.shields.io/badge/GitHub-mridulg2006--cloudDev-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a> <a href="https://www.linkedin.com/in/mridul-gupta-69aa58187"><img src="https://img.shields.io/badge/LinkedIn-mridul--gupta-0EA5E9?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn profile" /></a> <a href="https://mridul-gupta-portfolio.pages.dev"><img src="https://img.shields.io/badge/Portfolio-mridul--gupta--portfolio-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a> <a href="mailto:mridulgupta1806@gmail.com"><img src="https://img.shields.io/badge/Email-mridulgupta1806%40gmail.com-0EA5E9?style=flat-square&logo=gmail&logoColor=white" alt="Email mridulgupta1806@gmail.com" /></a> |
 
 ## 👋 About me
 
