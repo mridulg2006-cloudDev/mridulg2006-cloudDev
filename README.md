@@ -209,6 +209,9 @@ Terminal CLI that builds personalised passwords from your chosen length, charact
 
 <p align="center">
   <a href="https://github.com/mridulg2006-cloudDev"><img src="https://img.shields.io/badge/GitHub-mridulg2006--cloudDev-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/mridul-gupta-69aa58187"><img src="https://img.shields.io/badge/LinkedIn-mridul--gupta-0EA5E9?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn profile" /></a>
+  <a href="https://mridul-gupta-portfolio.pages.dev"><img src="https://img.shields.io/badge/Portfolio-mridul--gupta--portfolio-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
+  <a href="mailto:mridulgupta1806@gmail.com"><img src="https://img.shields.io/badge/Email-mridulgupta1806%40gmail.com-0EA5E9?style=flat-square&logo=gmail&logoColor=white" alt="Email mridulgupta1806@gmail.com" /></a>
 </p>
 
 <p align="center">
